@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contadores e Acumuladores</title>
+    <link rel="stylesheet" href="exercicio5.css">
+    <link rel="shortcut icon" href="fotos/favicon contas.png" type="image/x-icon">
+   
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Programa contas do mês:</h1><hr>
+         <img src="fotos/acumuladores.jpg" alt="">
+        <form>
+            <label for="descricao da conta">Descrição da conta:</label>
+            <input type="text" id="texto" required placeholder="Digite aqui"><br>
+            
+            <label for="descricao valor">Valor a pagar:</label> 
+            <input type="number" id="valor" required placeholder="Digite aqui" min="0" step="0.01">
+
+            <button type="submit">Registrar conta</button>
+            <button type="reset">limpar dados</button>
+
+            <pre id="pre1"></pre>
+            <pre id="pre2"></pre>
+        </form>
+    </div>
+    
+    <script src="exercicio5.js"></script>
+</body>
+</html>

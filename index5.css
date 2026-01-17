@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*zero os parametros do navegador*/
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /*gradiente roxo*/
+    min-height: 100vh; /*altura minima de 100% da tela*/
+    display: flex; 
+    justify-content: center;  /*centraliza horizontamente*/
+    align-items: center; /*centraliza verticalmente*/
+    padding: 20px; /*espaçamento nas bordas para telas pequenas*/
+}
+h1 {
+    color: #2d3748;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+}
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 100%; /*ocupa toda a largura disponivel até o maximo*/
+}
+img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block; /*remove espaço extra abaixo da imagem*/
+    margin: 0 auto 30px; /*centraliza e adiciona espaço abaixo*/
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+hr {
+  margin-bottom: 20px;
+  border: none;   /*remove a borda padrão  */
+  height: 10px;    /*altura da linha    */
+  background: linear-gradient(to right, transparent, #3b82f6, transparent);  /*
+  gradiente que começa transparente , fica azul no meio e termina transparente */
+}
+form {
+    display: flex;
+    flex-direction: column; /*organiza elementos em coluna*/
+    gap: 20px; /*esdpaçamento entre elementos do formulario*/
+}
+label {
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    display: block;   /*faz o label ocupar toda linha inteira*/
+}
+input[type="text"],
+input[type="number"] {
+    width: 100%; /*largura toatal*/
+    padding: 12px 16px; /*espaçamento interno confortavel*/
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f7fafc;
+}
+input[type="text"]:focus,
+input[type="number"]:focus {
+    outline: none; /*remove borda padrão do navegador*/
+    border-color: #667eea;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+.button-group {
+    display: flex;
+    gap: 12px;  /*espaçamento entre os botões*/
+    margin-top: 10px;   /*espaçamentop acima dos botões*/
+}
+button {
+    flex: 1;   /*ambos botões ocupam o mesmo espaço*/
+    padding: 14px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none; /*remove a borda padrão*/
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease; /*transição suave*/
+    text-transform: uppercase;  /*tetxo em maiusculo*/
+    letter-spacing: 0.5px;  /*espaçamento entre letras*/
+}
+button[type="submit"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.6);
+}
+button[type="submit"]:active {
+    transform: translateX(0);  /*retorna a posição original*/
+}
+button[type="reset"] {
+    background: blue;
+   color: white;
+}
+button[type="reset"]:hover {
+    background: #f30606;
+    transform: translateY(-2px); /*leve movimento ´para cima quando passa o mouse emcima*/
+}
+#pre1,
+#pre2 {
+    background: #f7fafc;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #667eea; /*barra colorida a esquerda*/
+    margin-top: 25px;
+    min-height: 50px; /*altura minima*/
+    color: #2d3748;
+    font-size: 1rem;
+    line-height: 1.6; /*espaçamento emtre linhas*/
+    word-wrap: break-word;  /*quebra palavras longas*/
+}
+#pre2 {
+    background: #edf2f7;
+    border-left-color: #48bb78;
+    font-weight: 600;
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 30px; /* Reduz padding */
+  }
+  
+  h1 {
+    font-size: 1.75rem; /* Título um pouco menor */
+  }
+  
+  img {
+    max-width: 200px; /* Imagem menor */
+  }
+}
+
+/* Smartphones (até 480px) */
+@media (max-width: 480px) {
+  body {
+    padding: 15px; /* Reduz padding do body */
+  }
+  
+  .container {
+    padding: 25px; /* Reduz ainda mais o padding */
+  }
+  
+  h1 {
+    font-size: 1.5rem; /* Título menor */
+    margin-bottom: 20px; /* Menos espaço abaixo */
+  }
+  
+  img {
+    max-width: 150px; /* Imagem ainda menor */
+    margin-bottom: 20px; /* Menos espaço abaixo */
+  }
+  
+  .button-group {
+    flex-direction: column; /* Botões em coluna em telas pequenas */
+    gap: 10px; /* Menos espaço entre botões */
+  }
+  
+  button {
+    width: 100%; /* Botões ocupam largura total */
+  }
+  
+  #pre1,
+  #pre2 {
+    padding: 15px; /* Reduz padding dos resultados */
+    font-size: 0.9rem; /* Fonte um pouco menor */
+  }
+}
+
+/* Telas muito pequenas (até 320px) */
+@media (max-width: 320px) {
+  .container {
+    padding: 20px; /* Padding mínimo */
+  }
+  
+  h1 {
+    font-size: 1.25rem; /* Título ainda menor */
+  }
+  
+  input[type="text"],
+  input[type="number"] {
+    padding: 10px 12px; /* Inputs menores */
+    font-size: 0.95rem; /* Fonte menor */
+  }
+  
+  button {
+    padding: 12px 20px; /* Botões menores */
+    font-size: 0.9rem; /* Fonte menor */
+  }
+}
